@@ -45,10 +45,10 @@ export class HackerNewsAPIService {
   }
 }
 
-function lazyFetch<T>(url, options?) {
+function lazyFetch<T>(url) {
   return new Observable<T>(fetchObserver => {
     let cancelToken = false;
-    fetch(url, options)
+    fetch(url)
       .then(res => {
         if (!cancelToken) {
           return res.json()
