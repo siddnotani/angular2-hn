@@ -16,7 +16,6 @@ const routes: Routes = [
 
 @NgModule({
   imports: [ SharedComponentsModule, CommonModule, RouterModule, PipesModule, RouterModule.forChild(routes) ],
-  declarations: [ ItemDetailsComponent, CommentComponent ],
-  exports: [ ItemDetailsComponent, RouterModule]
+  declarations: [ ItemDetailsComponent, CommentComponent ]
 })
 export class ItemDetailsModule {}
