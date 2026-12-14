@@ -12,7 +12,6 @@ import { PipesModule } from './shared/pipes/pipes.module';
 import { ServiceWorkerModule } from '@angular/service-worker';
 import { environment } from '../environments/environment';
 import { HackerNewsAPIService } from './shared/services/hackernews-api.service';
-import { SettingsService } from './shared/services/settings.service';
 
 @NgModule({
     declarations: [AppComponent, FeedComponent, ItemComponent],
@@ -26,7 +25,7 @@ import { SettingsService } from './shared/services/settings.service';
             enabled: environment.production,
         }),
     ],
-    providers: [HackerNewsAPIService, SettingsService],
+    providers: [HackerNewsAPIService],
     bootstrap: [AppComponent],
 })
 export class AppModule {}
