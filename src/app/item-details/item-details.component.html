@@ -15,7 +15,7 @@
         </a>
       </p>
     </div>
-    <div class="laptop" [class.item-header]="item.comments_count > 0 || item.type === 'job'" [class.head-margin]="item.text">
+    <div class="laptop" [class.item-header]="item.comments_count > 0 || item.type === 'job'">
       <p *ngIf="hasUrl">
         <a class="title" href="{{item.url}}" [attr.target]="settings.openLinkInNewTab ? '_blank' : null" [attr.rel]="settings.openLinkInNewTab ? 'noopener' : null">
         {{item.title}}
