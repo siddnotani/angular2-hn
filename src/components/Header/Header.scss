@@ -76,7 +76,7 @@
     }
   }
 
-  .header-nav {
+  #header .header-nav {
     display: inline-block;
     margin-left: 20px;
 
@@ -84,7 +84,8 @@
       margin-left: 60px;
     }
 
-    a {
+    a,
+    a:visited {
       color: hsla(0, 0%, 100%, 0.9);
       text-decoration: none;
       margin: 0 5px;
@@ -95,7 +96,8 @@
       }
     }
 
-    .active {
+    a.active,
+    a.active:visited {
       color: #fff;
     }
   }
