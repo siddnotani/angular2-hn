@@ -7,7 +7,6 @@ export class Story {
     title: string;
     points: number;
     user: string;
-    time: number;
     time_ago: number;
     type: FeedType;
     url: string;
@@ -16,6 +15,4 @@ export class Story {
     comments_count: number;
     poll: PollResult[];
     poll_votes_count: number;
-    deleted: boolean;
-    dead: boolean;
 }
