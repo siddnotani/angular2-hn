@@ -58,10 +58,6 @@
       .nav {
         a {
           color: $secondary-link-color;
-
-          @media #{$mobile-only} {
-            color: $secondary-link-color;
-          }
         }
       }
 
